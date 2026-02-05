@@ -1,0 +1,193 @@
+Create an interactive, single-page digital resume/CV for a fictional senior frontend developer named "Alex Morgan." The design should follow current web trends (2024-2025) including glass morphism, minimalism with bold accents, and subtle micro-interactions. The site must be fully responsive with a mobile-first approach.
+
+Core Technical Requirements:
+
+Implement smooth scroll-triggered animations (fade-ins, slide-ups, scale effects) using CSS/JavaScript
+
+Create a sticky navigation that highlights active sections as user scrolls
+
+Use CSS Grid & Flexbox for modern layouts
+
+Include dark/light mode toggle with system preference detection
+
+Ensure perfect mobile responsiveness with hamburger menu
+
+Design Aesthetics:
+
+Primary color: Deep purple/violet gradient (#6D28D9 to #8B5CF6)
+
+Secondary: Neutrals (slate gray, white)
+
+Typography: Modern sans-serif (Inter or SF Pro Display)
+
+Include glass morphism effects on cards with backdrop-blur
+
+Add animated gradient borders on interactive elements
+
+Use floating subtle shapes in background for depth
+
+Page Structure & Content:
+
+1. Hero Section (Full Viewport)
+
+Left: Large animated text "Hi, I'm Alex Morgan" with typewriter effect
+
+Subtitle: "Senior Frontend Developer · UI/UX Enthusiast · 8+ Years"
+
+Right: Abstract circular avatar placeholder with gradient ring animation
+
+Floating social icons (GitHub, LinkedIn, Twitter)
+
+Down arrow with smooth scroll indicator
+
+2. Skills Visualization Section
+
+Title: "Tech Stack & Expertise"
+
+Interactive radial progress bars for core skills (React 95%, Vue 85%, TypeScript 90%)
+
+Tag cloud visualization for other skills (Next.js, GraphQL, Tailwind, etc.)
+
+Proficiency matrix with 3 categories: Expert, Advanced, Familiar
+
+Hover effects on skills to show years of experience
+
+3. Timeline Experience Section
+
+Title: "Career Journey"
+
+Vertical timeline on desktop, horizontal scroll on mobile
+
+Each timeline entry has:
+
+Company logo placeholder
+
+Role & duration (e.g., "Lead Developer @ TechCorp · 2021-Present")
+
+2-3 bullet achievements
+
+Tech stack used (badge style)
+
+Animated connecting lines between entries
+
+Hover-to-expand for details
+
+4. Project Demos Section
+
+Title: "Featured Projects"
+
+Interactive card grid (3 columns desktop, 1 column mobile)
+
+Each project card includes:
+
+Project image/video placeholder
+
+Project name & brief description
+
+Tech stack tags
+
+Live demo button (opens modal)
+
+GitHub link button
+
+Filter buttons to sort by: All, React, Vue, Full-Stack
+
+Modal/popup to showcase project details when clicked
+
+5. Contact Form Section
+
+Title: "Let's Connect"
+
+Clean contact form with floating labels
+
+Fields: Name, Email, Company, Message
+
+Form validation with real-time feedback
+
+"Send Message" button with loading animation
+
+Alternative contact methods:
+
+Email: alex@morgan.dev (with copy-to-clipboard)
+
+Phone: +1 (555) 123-4567
+
+Location: "Open to Remote or NYC"
+
+Download CV button (PDF icon)
+
+6. Interactive Elements & Micro-interactions:
+
+Hover animations on all buttons/cards
+
+Scroll progress indicator at top of page
+
+Theme toggle with smooth transition
+
+"Back to top" floating button that appears after scrolling
+
+Particle background effect in hero section
+
+Smooth page transitions between sections
+
+Mobile-Specific Features:
+
+Collapsible hamburger menu with slide-in animation
+
+Touch-friendly button sizes (min 44px)
+
+Swipeable project carousel
+
+Optimized images and lazy loading
+
+Reduced motion preference detection
+
+Deliverable Requirements:
+
+Full HTML, CSS, and JavaScript code
+
+Comments for key interactive components
+
+No external dependencies (use vanilla JS or minimal libraries)
+
+Cross-browser compatible
+
+SEO-optimized semantic HTML
+
+Current Trend Features to Include:
+
+Animated gradients in backgrounds
+
+Scroll-driven animations (no libraries, use CSS @scroll-timeline if supported)
+
+3D tilt effect on project cards using JS
+
+Page transition animations between sections
+
+Variable fonts for dynamic typography
+
+Neumorphism-inspired buttons in light mode
+
+Custom cursor effect (optional, can be toggled)
+
+Audio toggle for subtle hover sounds (optional)
+
+How to use this prompt:
+
+With ChatGPT/Claude/Gemini: "Create the code for this interactive resume website"
+
+With Midjourney/DALL-E: "Generate a visual mockup of a modern digital resume website with glass morphism and gradient effects"
+
+With Framer/Webflow AI: "Build a prototype of this interactive resume"
+
+Pro Tips to add:
+
+Include a skills radar chart as an alternative visualization
+
+Add coding activity visualization (like GitHub contributions)
+
+Implement voice note feature where Alex can record a quick intro
+
+Add certification badges that rotate on hover
+
+Include visitor counter for recruiters to see interest level
